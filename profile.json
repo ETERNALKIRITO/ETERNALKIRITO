@@ -7,7 +7,9 @@
   "motion": true,
   "iconFill": true,
   "order": [
+    "wave",
     "hero",
+    "wave",
     "about",
     "stack",
     "projects",
