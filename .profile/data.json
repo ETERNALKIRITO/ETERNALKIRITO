@@ -1,0 +1,355 @@
+{
+ "key": "1f7abc5d",
+ "stars": 0,
+ "contributions": 0,
+ "repos": 26,
+ "followers": 0,
+ "languages": [
+  [
+   "JavaScript",
+   3013011
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 0
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "vackrooms",
+   "url": "https://github.com/ETERNALKIRITO/vackrooms",
+   "text": "An endless first-person backrooms game, presented as a damaged VHS recording. Next.js, Three.js, Rapier, WebGPU.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "TempleOS-Web",
+   "url": "https://github.com/ETERNALKIRITO/TempleOS-Web",
+   "text": "TempleOS running in the browser",
+   "fork": true,
+   "stars": 0,
+   "language": "HolyC",
+   "topics": []
+  },
+  {
+   "name": "TDrive",
+   "url": "https://github.com/ETERNALKIRITO/TDrive",
+   "text": "Go + Wails desktop app I built as my first Go project. It uses a private Telegram channel like a “cloud drive” so you can upload,   download, and organize files into folders (for learning/education only).",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "portal-2",
+   "url": "https://github.com/ETERNALKIRITO/portal-2",
+   "text": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "MyFileDumps",
+   "url": "https://github.com/ETERNALKIRITO/MyFileDumps",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "minecraft-assets",
+   "url": "https://github.com/ETERNALKIRITO/minecraft-assets",
+   "text": "Extracted Minecraft Assets",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "mcsrc",
+   "url": "https://github.com/ETERNALKIRITO/mcsrc",
+   "text": "An online Minecraft source code viewer",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mc-1.12.2-source_files",
+   "url": "https://github.com/ETERNALKIRITO/mc-1.12.2-source_files",
+   "text": "Source files for Minecraft 1.12.2, since it's rather hard to find.",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Libraries",
+   "url": "https://github.com/ETERNALKIRITO/Libraries",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "horizon",
+   "url": "https://github.com/ETERNALKIRITO/horizon",
+   "text": "Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against vanilla with 281 differential harnesses. Get it with the Horizon launcher.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "GX-Launcher.github.io",
+   "url": "https://github.com/ETERNALKIRITO/GX-Launcher.github.io",
+   "text": "The New GX-Launcher. No Longer Skidded. No Longer Hacked. Now With A Settings Page. Better Overall.",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Global_GF-WC",
+   "url": "https://github.com/ETERNALKIRITO/Global_GF-WC",
+   "text": "Global CDN Provider For GifCycler's Gifs And WeirdClock's Hover Texts",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Five-Nights-At-Winstons",
+   "url": "https://github.com/ETERNALKIRITO/Five-Nights-At-Winstons",
+   "text": "FNAW source or something",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "ETERNALKIRITO",
+   "url": "https://github.com/ETERNALKIRITO/ETERNALKIRITO",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Eaglercraft-26.2-Workspace",
+   "url": "https://github.com/ETERNALKIRITO/Eaglercraft-26.2-Workspace",
+   "text": "Eaglercraft 26.2 workspace (use this for clients)",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Eaglercraft-26.2-u2-workspace",
+   "url": "https://github.com/ETERNALKIRITO/Eaglercraft-26.2-u2-workspace",
+   "text": "Eaglercraft 26.2 u2 public workspace",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Eagler-Modpack-1.6.4-Backup-Archive",
+   "url": "https://github.com/ETERNALKIRITO/Eagler-Modpack-1.6.4-Backup-Archive",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "CyberCity",
+   "url": "https://github.com/ETERNALKIRITO/CyberCity",
+   "text": "A walkable ASCII cyberpunk city in one self-contained HTML file",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "chrome-dino-enhanced",
+   "url": "https://github.com/ETERNALKIRITO/chrome-dino-enhanced",
+   "text": "Chrome Dino, but with enhancement that works for most browsers",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "blob-opera-enhanced",
+   "url": "https://github.com/ETERNALKIRITO/blob-opera-enhanced",
+   "text": "Google's Blob Opera comes with enhancements",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ayuncraft-web",
+   "url": "https://github.com/ETERNALKIRITO/ayuncraft-web",
+   "text": "the web folder of ayuncraft that you can deploy using apps like vercel",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ayuncraft-src",
+   "url": "https://github.com/ETERNALKIRITO/ayuncraft-src",
+   "text": "sourcecode for ayuncraft",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ayuncraft",
+   "url": "https://github.com/ETERNALKIRITO/ayuncraft",
+   "text": "ayuncraft web",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "AxinityIcons",
+   "url": "https://github.com/ETERNALKIRITO/AxinityIcons",
+   "text": "All Rights Reserved, Refer To LICENSE File.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ascii-shader-sandbox",
+   "url": "https://github.com/ETERNALKIRITO/ascii-shader-sandbox",
+   "text": "GPU ASCII-art generator",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "abztract",
+   "url": "https://github.com/ETERNALKIRITO/abztract",
+   "text": "Create abstract shapes from a seed. Explore 45 shape families, fine-tune the geometry, and export SVG or PNG.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ]
+}
