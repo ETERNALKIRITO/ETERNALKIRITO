@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "login": "ETERNALKIRITO",
+  "seed": "#4403B8",
+  "seedFromAvatar": true,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "socials",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm NOT",
+    "name": "Kirito",
+    "subtitle": "I'm 𝓑𝓞𝓡𝓔𝓓 ...",
+    "typing": true,
+    "avatarShape": "flower",
+    "chips": [
+      {
+        "icon": "favorite",
+        "label": "AXINITY"
+      }
+    ]
+  },
+  "about": {
+    "title": "...Me...",
+    "items": [
+      {
+        "icon": "local_fire_department",
+        "label": "...𝓛𝓪𝔃𝔂 ..𝓐𝓼𝓼 ..𝓕𝓾𝓵𝓵𝓼𝓽𝓪𝓬𝓴 ..𝓓𝓮𝓿𝓮𝓵𝓸𝓹𝓮𝓻"
+      },
+      {
+        "icon": "ac_unit",
+        "label": "Love frontend (have to deal with backend often unwillingly)"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Skills",
+    "groups": [
+      {
+        "title": "Main Stack",
+        "items": [
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "Github"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          }
+        ]
+      },
+      {
+        "title": "Lesser Used Stack",
+        "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:dotnet",
+            "label": ".NET"
+          },
+          {
+            "icon": "brand:electron",
+            "label": "Electron"
+          },
+          {
+            "icon": "brand:tauri",
+            "label": "Tauri"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "AxinityIcons"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub Activity",
+    "stars": "Stars Earned",
+    "contributions": "Current Year Contribs",
+    "repos": "Public Repos",
+    "followers": "Followers",
+    "calendar": "Last Month",
+    "weekdays": "SMTWTFS",
+    "languages": "Most Used Langs Across My Repos",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current Streak",
+    "longest": "Longest This Year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "star",
+        "url": "https://example.com"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
