@@ -11,11 +11,11 @@
     "about",
     "stack",
     "projects",
-    "stats",
-    "streak",
     "wave",
+    "buttons",
     "socials",
-    "buttons"
+    "stats",
+    "streak"
   ],
   "hidden": [],
   "hero": {
@@ -143,24 +143,7 @@
     "days": "days"
   },
   "socials": {
-    "items": [
-      {
-        "icon": "star",
-        "url": "https://example.com"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
-      }
-    ],
+    "items": [],
     "variant": "chip",
     "fill": "tonal",
     "card": true
@@ -169,14 +152,26 @@
     "items": [
       {
         "icon": "language",
-        "label": "My website",
+        "label": "Axinity",
         "url": "https://example.com",
         "style": "filled"
       },
       {
-        "icon": "book_2",
-        "label": "All repositories",
-        "url": "",
+        "icon": "brand:discord",
+        "label": "Discord",
+        "url": "https://discord.com",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:x",
+        "label": "Twitter",
+        "url": "https://x.com",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:youtube",
+        "label": "Youtube",
+        "url": "https://youtube.com",
         "style": "tonal"
       }
     ],
